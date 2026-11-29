@@ -6,6 +6,7 @@ package supportcenter;
  */
 public class SimulationClock {
 
+    private static final int SECONDS_PER_MINUTE = 60;
     private long nowSeconds;
 
     public long now() {
@@ -21,6 +22,6 @@ public class SimulationClock {
 
     /** Formats seconds as mm:ss, e.g. 90 -> "01:30". */
     public static String format(long seconds) {
-        return String.format("%02d:%02d", seconds / 60, seconds % 60);
+        return String.format("%02d:%02d", seconds / SECONDS_PER_MINUTE, seconds % SECONDS_PER_MINUTE);
     }
 }
