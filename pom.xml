@@ -12,6 +12,8 @@
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit.version>5.11.4</junit.version>
+        <!-- Minimum line coverage for the JaCoCo check; override with -Dcoverage.minimum=0.99 -->
+        <coverage.minimum>0.80</coverage.minimum>
         <!-- Start-up and console wiring only, no logic to test -->
         <sonar.coverage.exclusions>
             **/supportcenter/Main.java,
@@ -92,7 +94,7 @@
                                         <limit>
                                             <counter>LINE</counter>
                                             <value>COVEREDRATIO</value>
-                                            <minimum>0.80</minimum>
+                                            <minimum>${coverage.minimum}</minimum>
                                         </limit>
                                     </limits>
                                 </rule>

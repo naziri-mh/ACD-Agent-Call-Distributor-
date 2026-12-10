@@ -33,3 +33,13 @@ Projeyi derlemek için proje kök dizininde şu komutu çalıştırın:
 ```bash
 mvn clean compile
 
+
+## Demo
+
+Her haftanın çalışmasını tek komutla canlı göstermek için `demo/` klasörüne bakın: [demo/README.md](demo/README.md)
+
+```bash
+git config core.hooksPath .githooks   # pre-commit hook'u açar (klon başına bir kez)
+./demo/1-simulation.sh                # simülasyon
+./demo/2-tests-coverage.sh            # testler ve kapsama
+```
